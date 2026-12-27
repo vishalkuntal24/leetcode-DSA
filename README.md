@@ -113,10 +113,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0836-rectangle-overlap) |
+| [3894-traffic-signal-color](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0058-length-of-last-word) |
+| [3894-traffic-signal-color](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
