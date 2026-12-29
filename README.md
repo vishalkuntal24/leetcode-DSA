@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2404-most-frequent-even-element](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2404-most-frequent-even-element) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Geometry
 |  |
 | ------- |
