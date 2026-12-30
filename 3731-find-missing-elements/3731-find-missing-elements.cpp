@@ -2,23 +2,28 @@ class Solution {
 public:
     vector<int> findMissingElements(vector<int>& nums) 
     {
-        sort(nums.begin(),nums.end()) ;
-        
         int n = nums.size() ;
 
-        vector<int>list ;
-        for(int i=0 ; i<n-1 ; i++)
+        int maxi=INT_MIN ;
+        int mini=INT_MAX ;
+
+        vector<bool>freq(101,false) ;
+
+        for ( int i=0 ; i<n ; i++)
         {
-            if((nums[i]+1)!= (nums[i+1])) 
-            {
-                for(int j=nums[i]+1 ; j<nums[i+1] ; j++)
-                {
-                    list.push_back(j) ;
-                }
-            }
+            if(nums[i]<mini) mini=nums[i] ;
+            if(nums[i]>maxi) maxi=nums[i] ;
+            freq[nums[i]]=true ;
         }
 
-        return list ;
-        
+        vector<int> ans ;
+
+        for(int i=mini+1 ; i<maxi ; i++)
+        {
+            if(!freq[i]) ans.push_back(i) ;
+        }
+
+        return ans ;
+
     }
 };
