@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2404-most-frequent-even-element](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2404-most-frequent-even-element) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2404-most-frequent-even-element) |
 ## Divide and Conquer
 |  |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2404-most-frequent-even-element) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -132,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0058-length-of-last-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
