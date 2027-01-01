@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -196,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
