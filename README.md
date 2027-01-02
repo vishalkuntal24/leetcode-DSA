@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0836-rectangle-overlap) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3894-traffic-signal-color](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -203,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/0278-first-bad-version) |
+## Enumeration
+|  |
+| ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/vishalkuntal24/leetcode-DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 <!---LeetCode Topics End-->
